@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhil Raj | Full-Stack Developer & Cloud Enthusiast</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">Akhil<span class="dot">.</span></a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="btn-nav">Hire Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <span class="badge">👋 Hello, I'm</span>
+            <h1>AKHIL RAJ</h1>
+            <h2 class="typing-text">Full-Stack Developer | Cloud & Data Enthusiast</h2>
+            <p class="summary-text">
+                Detail-oriented B.Sc. Computer Science final-year student with strong skills in full-stack development, system design, troubleshooting, data management, and cloud fundamentals. 
+                Experienced in building real-time applications, secure backend systems, and responsive UI components. 
+                Passionate about creating scalable, production-ready solutions.
+            </p>
+            <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem;">
+                <i class="fas fa-map-marker-alt" style="color: var(--primary)"></i> Mavelikara, Kerala | 
+                <i class="fas fa-envelope" style="color: var(--primary)"></i> akhilrajakhraj@gmail.com
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="https://github.com/akhilrajakraj" target="_blank" class="btn-secondary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/akhilrajakhraj" target="_blank" class="btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <div class="img-wrapper">
+                <img src="assets/profile.jpg" alt="Akhil Raj" onerror="this.src='https://via.placeholder.com/400?text=Akhil+Raj'">
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                
+                <div class="skill-card">
+                    <i class="fas fa-code icon"></i>
+                    <h3>Programming</h3>
+                    <p>Python, Java, C, JavaScript</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-laptop-code icon"></i>
+                    <h3>Web Development</h3>
+                    <p>React, Vite, HTML, CSS, Tailwind CSS, PHP</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-server icon"></i>
+                    <h3>Backend & APIs</h3>
+                    <p>FastAPI, Node.js (Basics), REST APIs</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-bolt icon"></i>
+                    <h3>Real-Time Systems</h3>
+                    <p>Socket.IO, WebSockets</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-database icon"></i>
+                    <h3>Databases</h3>
+                    <p>MySQL, SQLite</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-lock icon"></i>
+                    <h3>Authentication</h3>
+                    <p>JWT, OAuth2, Bcrypt</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-cloud icon"></i>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Docker (Basics), CI/CD Concepts, Cloud Fundamentals, Git, Linux, Postman</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-users icon"></i>
+                    <h3>Soft Skills</h3>
+                    <p>Problem-Solving, Communication, Teamwork, Adaptability</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/teamchat.png" alt="TeamChat Interface" onerror="this.style.background='#1e293b'">
+                    </div>
+                    <div class="card-content">
+                        <h3>TeamChat <span class="tag">Real-Time</span></h3>
+                        <p class="project-desc">A full-stack real-time team chat application (Slack Clone).</p>
+                        <ul class="project-bullets">
+                            <li>Implemented bi-directional real-time communication using <strong>Socket.IO</strong> & WebSockets.</li>
+                            <li>Built secure authentication using <strong>JWT</strong> and <strong>Bcrypt</strong>.</li>
+                            <li>Designed modern UI with <strong>Tailwind CSS</strong> and <strong>Framer Motion</strong>.</li>
+                            <li>Integrated <strong>Optimistic UI</strong> updates for zero-latency feel.</li>
+                            <li>Added presence tracking (Online/Offline status).</li>
+                            <li>Scalable <strong>FastAPI</strong> backend architecture.</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>React</span><span>FastAPI</span><span>Socket.IO</span><span>JWT</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/stitchverse.png" alt="StitchVerse Interface" onerror="this.style.background='#1e293b'">
+                    </div>
+                    <div class="card-content">
+                        <h3>StitchVerse <span class="tag">Platform</span></h3>
+                        <p class="project-desc">A tailor-customer service platform for design ordering and tracking.</p>
+                        <ul class="project-bullets">
+                            <li>Implemented order tracking, product customization, and admin dashboard.</li>
+                            <li>Designed normalized <strong>MySQL</strong> schemas for reliable data.</li>
+                            <li>Developed maintainable backend logic to reduce query load.</li>
+                            <li>Secure user authentication and responsive layout.</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>PHP</span><span>MySQL</span><span>Tailwind CSS</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - 2026 (Expected)</div>
+                    <h3>Bachelor of Science (B.Sc.) Computer Science</h3>
+                    <span class="timeline-school">Mar Ivanios College of Arts and Science, Mavelikara</span>
+                    <p><strong>CGPA: 8.11/10</strong></p>
+                    <p class="timeline-subjects">Key Subjects: Data Structures, Operating Systems, Database Systems, Web Development, Computer Networks, Cloud Computing</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023</div>
+                    <h3>CBSE Class 12</h3>
+                    <span class="timeline-school">Kerala, India</span>
+                    <p>Score: <strong>72%</strong></p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021</div>
+                    <h3>CBSE Class 10</h3>
+                    <span class="timeline-school">Kerala, India</span>
+                    <p>Score: <strong>85%</strong></p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg">
+        <div class="container">
+            <div class="split-grid">
+                
+                <div class="extras-col">
+                    <h2 class="section-title-small"><i class="fas fa-certificate"></i> Certifications</h2>
+                    <ul class="cert-list">
+                        <li>
+                            <strong>Google Data Analytics</strong>
+                            <span>Coursera (2025)</span>
+                        </li>
+                        <li>
+                            <strong>Generative AI: Introduction & Applications</strong>
+                            <span>Coursera (2025)</span>
+                        </li>
+                        <li>
+                            <strong>Python for Data Science, AI & Development</strong>
+                            <span>Coursera (2025)</span>
+                        </li>
+                        <li>
+                            <strong>Introduction to Artificial Intelligence</strong>
+                            <span>Coursera (2025)</span>
+                        </li>
+                        <li>
+                            <strong>Introduction to Software Engineering</strong>
+                            <span>Coursera (2025)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="extras-col">
+                    <h2 class="section-title-small"><i class="fas fa-globe"></i> Languages</h2>
+                    <div class="lang-tags">
+                        <span>English</span>
+                        <span>Hindi</span>
+                        <span>Malayalam</span>
+                    </div>
+
+                    <h2 class="section-title-small" style="margin-top: 2rem;"><i class="fas fa-heart"></i> Interests</h2>
+                    <div class="lang-tags">
+                        <span>UI/UX Design</span>
+                        <span>Cloud Computing</span>
+                        <span>Machine Learning</span>
+                        <span>Coding Challenges</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-wrapper">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">
+                Seeking roles in Software Development, IT Support, Backend Engineering, Cloud Engineering, or Data Analytics.
+            </p>
+            <div class="contact-info-bar">
+                <span><i class="fas fa-phone-alt"></i> +91-8113018358</span>
+                <span><i class="fas fa-envelope"></i> akhilrajakhraj@gmail.com</span>
+            </div>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="How can I help you?" required></textarea>
+                </div>
+                <button type="submit" id="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Akhil Raj. Built with precision.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
